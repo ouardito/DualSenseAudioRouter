@@ -1,0 +1,24 @@
+# Builds
+/build/
+/bin/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Clion
+.idea/
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# CMake user-local presets
+CMakeUserPresets.json
+
+# macOS
+.DS_Store
+
+# Local audio assets if you do not want to publish them
+# assets/*.wav
